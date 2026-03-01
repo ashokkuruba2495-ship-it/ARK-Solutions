@@ -1,0 +1,12 @@
+h1{
+    color: blueviolet;
+    text-align: center;
+}
+.home{
+    min-height: 80vh;
+}
+.img{
+    width: 1200px;
+    height: 600px;
+    margin-left: 150px;
+}

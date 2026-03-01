@@ -1,0 +1,36 @@
+.contact {
+  padding: 40px;
+  justify-content: center;
+  background: lightgray;
+  text-align: center;
+}
+
+.contact-form {
+  width: 350px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  justify-content: center;
+  text-align: center;
+  margin-left: 550px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid lightgrey;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.submitbutton {
+  width: 100%;
+  padding: 10px;
+  background: royalblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
